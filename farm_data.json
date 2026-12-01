@@ -1,0 +1,32 @@
+[
+    {
+        "date": "python -u \"c:\\Users\\Lenovo\\Desktop\\python_program\\.ipynb_checkpoints\\data_python\\assignment3\\challengeagrifarm.py\"",
+        "crop": "python -u \"c:\\Users\\Lenovo\\Desktop\\python_program\\.ipynb_checkpoints\\data_python\\assignment3\\challengeagrifarm.py\"",
+        "activity": "python -u \"c:\\Users\\Lenovo\\Desktop\\python_program\\.ipynb_checkpoints\\data_python\\assignment3\\challengeagrifarm.py\"",
+        "hours": 2
+    },
+    {
+        "date": "2026-12-1",
+        "crop": "Tomato",
+        "activity": "Watering",
+        "hours": 2
+    },
+    {
+        "date": "2026-12-02",
+        "crop": "Cauliflower",
+        "activity": "Weeding",
+        "hours": 3
+    },
+    {
+        "date": "2026-12-01",
+        "crop": "cauliflower",
+        "activity": "watering",
+        "hours": 6
+    },
+    {
+        "date": "2026-12-02",
+        "crop": "carrot",
+        "activity": "harvest",
+        "hours": 3
+    }
+]

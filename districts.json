@@ -1,0 +1,31 @@
+[
+    {
+        "name": "Sunsari",
+        "rain_mm": 145,
+        "temp_c": 31,
+        "humidity": 85
+    },
+    {
+        "name": "Dang",
+        "rain_mm": 10,
+        "temp_c": 36,
+        "humidity": 22
+    },
+    {
+        "name": "Kaski",
+        "rain_mm": "NA",
+        "temp_c": 24,
+        "humidity": 70
+    },
+    {
+        "name": "Jumla",
+        "rain_mm": 5,
+        "temp_c": 12
+    },
+    {
+        "name": "Chitwan",
+        "rain_mm": 70,
+        "temp_c": 33,
+        "humidity": 28
+    }
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "district": "Sunsari",
+        "flood_risk": "High",
+        "fire_risk": "Low"
+    },
+    {
+        "district": "Dang",
+        "flood_risk": "Low",
+        "fire_risk": "High"
+    },
+    {
+        "district": "Chitwan",
+        "flood_risk": "Medium",
+        "fire_risk": "High"
+    }
+]

@@ -1,0 +1,5 @@
+project,district,length_km,budget_crore,spent_crore,progress,cost_per_km,status,over_budget
+Mid-Hill Link,Kaski,42.0,120.0,96.0,85,2.86,On track,no
+Valley Ring Road,Kathmandu,27.0,300.0,210.0,60,11.11,On track,no
+Terai Feeder,Bara,18.0,40.0,44.0,100,2.22,Completed,YES
+Mountain Access,Solukhumbu,35.0,150.0,30.0,15,4.29,Delayed,no

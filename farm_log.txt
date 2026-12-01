@@ -1,0 +1,5 @@
+2026-11-01,Tomato,Watering,2
+2026-11-01,Cauliflower,Weeding,3
+2026-11-02,Tomato,Fertilizer,1
+2026-11-03,Cauliflower,Harvest,4
+2026-11-04,Tomato,Harvest,5
